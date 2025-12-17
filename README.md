@@ -18,7 +18,10 @@ This system manages concurrent rider requests and driver allocation using custom
 
 ## Running Commands
 
-Compile: g++ Project.cpp -o Project
-Run: ./Project
+# Compile:
+g++ Project.cpp -o Project
+
+# Run:
+./Project
 
 This project was developed as part of a Data Structures coursework.
